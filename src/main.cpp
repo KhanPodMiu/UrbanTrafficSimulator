@@ -3,6 +3,7 @@
 #include "algorithms/BFS.hpp"
 #include "algorithms/Dijkstra.hpp"
         
+#define SDL_MAIN_HANDLED
 #include "SDL2/SDL.h"
 #include "SDL2/SDL_image.h"
 #include "SDL2/SDL_ttf.h"

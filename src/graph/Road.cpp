@@ -3,9 +3,7 @@
 #include <stdexcept> // to use invalid_argument in line 31, 39
 
 #include <algorithm> // std::clamp, std::max
-#include <math.h>
-
-#include <algorithm>
+#include <cmath>
 
 #include "vehicles/Vehicle.hpp"
 // ─────────────────────────────────────────────────────────────────────────────
